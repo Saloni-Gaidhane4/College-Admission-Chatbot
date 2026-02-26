@@ -1,0 +1,67 @@
+[
+  {
+    "id": "6e09f6fc-e0a3-4978-a69b-c6c2a8683e6b",
+    "data": [
+      {
+        "text": "Eligibility for ",
+        "userDefined": false
+      },
+      {
+        "text": "BCA",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "838823f7-13c5-46a6-a040-e1f6154e7b04",
+    "data": [
+      {
+        "text": "Who can apply for ",
+        "userDefined": false
+      },
+      {
+        "text": "MBA",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "b8c640fb-397e-4f83-96c1-cda41c432074",
+    "data": [
+      {
+        "text": "What is eligibility for ",
+        "userDefined": false
+      },
+      {
+        "text": "B.Tech",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

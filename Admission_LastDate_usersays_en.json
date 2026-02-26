@@ -1,0 +1,41 @@
+[
+  {
+    "id": "e02e7fbe-fb81-468a-bb6c-ad5ea56e93af",
+    "data": [
+      {
+        "text": "When does admission close?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "011da36e-6164-40ab-8d70-61a8a1f67121",
+    "data": [
+      {
+        "text": "Admission deadline?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "da79c891-1b11-4408-8fd6-389a2c5ce26f",
+    "data": [
+      {
+        "text": "Last date to apply?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

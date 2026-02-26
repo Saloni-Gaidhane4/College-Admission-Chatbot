@@ -1,0 +1,9 @@
+{
+  "id": "f1f95bb9-bbdd-484b-9c3a-f78c79c88291",
+  "name": "CourseName",
+  "isOverridable": true,
+  "isEnum": false,
+  "isRegexp": false,
+  "automatedExpansion": false,
+  "allowFuzzyExtraction": false
+}

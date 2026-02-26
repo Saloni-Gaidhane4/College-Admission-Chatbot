@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cb8bcf70-ac5c-4247-9681-3bb171fc1320",
+    "data": [
+      {
+        "text": "How much is ",
+        "userDefined": false
+      },
+      {
+        "text": "BBA",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      },
+      {
+        "text": "?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ff59f183-9374-4b49-ba0f-d663d013aa58",
+    "data": [
+      {
+        "text": "Fee for ",
+        "userDefined": false
+      },
+      {
+        "text": "B.tech",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 1,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "7643cc98-2144-4533-9cea-a29ee05b23d0",
+    "data": [
+      {
+        "text": "Tell me ",
+        "userDefined": false
+      },
+      {
+        "text": "MBA",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      },
+      {
+        "text": " fee?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "1e5facad-0788-4bda-8e89-6f757820041e",
+    "data": [
+      {
+        "text": "What is ",
+        "userDefined": false
+      },
+      {
+        "text": "BCA",
+        "meta": "@CourseName",
+        "alias": "coursename",
+        "userDefined": false
+      },
+      {
+        "text": " fee?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

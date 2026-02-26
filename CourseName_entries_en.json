@@ -1,0 +1,27 @@
+[
+  {
+    "value": "BCA",
+    "synonyms": [
+      "bca"
+    ]
+  },
+  {
+    "value": "BBA",
+    "synonyms": [
+      "bba"
+    ]
+  },
+  {
+    "value": "B.Tech",
+    "synonyms": [
+      "btech,",
+      "b tech"
+    ]
+  },
+  {
+    "value": "MBA",
+    "synonyms": [
+      "mba"
+    ]
+  }
+]

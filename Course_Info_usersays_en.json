@@ -1,0 +1,54 @@
+[
+  {
+    "id": "e4726271-face-4e40-aad8-2d80d246ce19",
+    "data": [
+      {
+        "text": "Courses in your college",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "c85ebc1e-0559-4344-a58f-228c1d438bad",
+    "data": [
+      {
+        "text": "Available courses",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "123ae97a-b99d-4bca-ab08-345da3deed39",
+    "data": [
+      {
+        "text": "List available programs",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "44de7e82-6e58-40c7-b0fb-f38568efd3af",
+    "data": [
+      {
+        "text": "What courses do you offer?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]
